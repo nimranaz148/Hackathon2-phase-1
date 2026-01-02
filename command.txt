@@ -1,0 +1,24 @@
+python -m hackathon_2.cli add "My First Task" "This is a test task"
+
+----------------------------------------------
+list dekhy k liye
+python -m hackathon_2.cli list
+------------------------------------------
+update
+# Task ID 1 ka title badalne ke liye
+python -m hackathon_2.cli update 1 --title "Naya Title"
+
+# Task ID 1 ki description badalne ke liye
+python -m hackathon_2.cli update 1 --description "Nayi detail yahan likhein"
+
+--------------------------------------------
+Delete karne ke liye sirf Task ID deni ha
+# Task ID 1 ko delete karne ke liye
+python -m hackathon_2.cli delete 1
+
+
+-----------------------------------------
+
+Agar aapko ID yaad nahi hai, toh pehle list command chala kar saare tasks aur unki IDs dekh lein: 
+
+python -m hackathon_2.cli list
